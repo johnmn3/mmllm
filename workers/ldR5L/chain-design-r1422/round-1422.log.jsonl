@@ -1,0 +1,8 @@
+{"event":"manifest","ts":"2026-12-04T21:16:10Z","git_sha":"a73e8c755fc85f0d005b1be3b425cec83ff19f70","total_steps":81}
+{"event":"config","ts":"2026-12-04T21:16:10Z","recipe":{"MMLLM_REWARM_NETBANK_KEYS":"false","MMLLM_K_ALIGN_COEF":"0","MMLLM_SKIP_NETBANK_WARMSTART":"true","MMLLM_STEPS_PER_ROUND":"","MMLLM_N_ROUNDS":"","MMLLM_LR":"3e-3","MMLLM_LR_NET_MULT_END":"5.0","MMLLM_DISTILL_COEF_END":"5.0","MMLLM_DISTILL_MAGNITUDE_COEF":"0.0","MMLLM_NETBANK_ENABLED":"true"}}
+{"step":81,"event":"eval","loss":2.3756,"val_bpc":3.1522,"val_ppl":8.8902,"wall_s":6658.5}
+{"step":81,"event":"final","val_bpc":3.1522,"val_ppl":8.8902,"wall_s":6670.9}
+{"step":81,"event":"bank_saved","bank_path":"/tmp/mmllm-cpu/fim-bank-chain-stack","wall_s":6671.0}
+{"step":81,"event":"ablation","control_bpc":3.1522,"ablated_local_bpc":null,"delta_local":0.0000,"ablated_net_bpc":3.3248,"delta_net":0.1726,"ablated_both_bpc":3.3248,"delta_both":0.1726,"wall_s":6696.5}
+{"event":"training_energy","backend":"wall","wall_s":6696.6,"kwh":0.120910,"gco2eq":66.047,"n_tokens":1310720,"j_per_tok":0.332089,"tok_per_s":195.73,"peak_w":65.0,"peak_vram_gb":0.000,"total_vram_gb":0.000,"vram_idle_kwh_estimate":0.000000,"pue":1.150,"grid_g_per_kwh":475.0}
+{"event": "v_net_displacement", "round": 1422, "n_layers": 32, "moved_pct_mean": 0.006422692704923126, "moved_pct_min": 0.0005757756910358609, "moved_pct_max": 0.022080315019057595, "cos_mean": 0.9999641937938453, "cos_min": 0.9997565024996732}
